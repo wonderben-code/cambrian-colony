@@ -1,0 +1,5 @@
+# Branch head manifest — 2026-12-22T13-00-27Z
+# repo: wonderben-code/cambrian-colony
+# Each line: <branch> <tab> <head sha>. A commit hash contains its
+# entire ancestry, so stamping these heads stamps all history behind them.
+main	c7f2d45db27648524633b7aa3df9a992316c4eca
